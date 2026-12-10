@@ -1,21 +1,21 @@
 {
-  "version": "19.4.10",
+  "version": "19.4.11",
   "platforms": {
     "x86_64-linux": {
-      "url": "https://github.com/can1357/oh-my-pi/releases/download/v19.4.10/omp-linux-x64",
-      "hash": "sha256-HJbp5UKojkqnGvS0wsdAZpVrlrNIqVEZm7tDf5TEHBg="
+      "url": "https://github.com/can1357/oh-my-pi/releases/download/v19.4.11/omp-linux-x64",
+      "hash": "sha256-Z34TpXQfu3tUhXmfkOLFST067JzCLMuYvY/oHNrDROc="
     },
     "aarch64-linux": {
-      "url": "https://github.com/can1357/oh-my-pi/releases/download/v19.4.10/omp-linux-arm64",
-      "hash": "sha256-h/rLAK/6Emt+NXJyIjrQgMg1F49+zc1b3ZkrN50RW/I="
+      "url": "https://github.com/can1357/oh-my-pi/releases/download/v19.4.11/omp-linux-arm64",
+      "hash": "sha256-7HpTQYVipJdQJidtnGdQqBzxzCVwBxpd71agEQr+ZWY="
     },
     "x86_64-darwin": {
-      "url": "https://github.com/can1357/oh-my-pi/releases/download/v19.4.10/omp-darwin-x64",
-      "hash": "sha256-HykOPh6Bk6D/Kr1PZnIqim7V/xHJ6FJqmztZaAyq4X4="
+      "url": "https://github.com/can1357/oh-my-pi/releases/download/v19.4.11/omp-darwin-x64",
+      "hash": "sha256-3MDa1C6wHflwT2uml8LMVtFbHkOdSS/3fT336qOq4H0="
     },
     "aarch64-darwin": {
-      "url": "https://github.com/can1357/oh-my-pi/releases/download/v19.4.10/omp-darwin-arm64",
-      "hash": "sha256-2Vi7P6hxneKjL1imLrVAOsWgX9d/kOudwUy20Xv9NTk="
+      "url": "https://github.com/can1357/oh-my-pi/releases/download/v19.4.11/omp-darwin-arm64",
+      "hash": "sha256-sssq7UCaswQBGEcEJy+Q1NkkzAsPj1GGehgtkN9gxaU="
     }
   }
 }
