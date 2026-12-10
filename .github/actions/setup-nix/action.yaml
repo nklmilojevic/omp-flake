@@ -8,4 +8,4 @@ runs:
       uses: DeterminateSystems/nix-installer-action@420a879af347a08ffc8f16adc3d1c8a154d1b251 # main
 
     - name: Setup Nix cache
-      uses: DeterminateSystems/magic-nix-cache-action@3ce808c4616337d56ef5ce6c762be0aff8eeb5d9 # main
+      uses: DeterminateSystems/magic-nix-cache-action@7a757cab7ee1211f45fdf169aa82f04b7296e697 # main
